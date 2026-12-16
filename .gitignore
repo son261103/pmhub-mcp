@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.mcp.json

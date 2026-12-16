@@ -1,0 +1,33 @@
+{
+  "bin": {
+    "pmhub-mcp": "dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.6.7"
+  },
+  "description": "MCP server for PM Hub: let an agent create, list and check PM Hub tasks without the web UI.",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "name": "pmhub-mcp",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "test": "node test.mjs"
+  },
+  "type": "module",
+  "version": "0.3.0"
+}
